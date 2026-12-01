@@ -1277,6 +1277,14 @@
       "date": "2026-12-01",
       "slot": "morning",
       "note": "timely slot — topic bank exhausted (90/90 used); cursor stays 90; RIMCEE 2026 admit card CONFIRMED out 30 Nov 2026 (live portal check 1 Dec ~7:16 AM IST; notice PDF timestamp 15:46, after the 30 Nov 2:17 PM 'still not out' check) — first dedicated admit-card-out guide on either site; also fixes a pre-existing ',,' hole in articles.ts (index 228, from the 30 Nov evening run) that broke node validation"
+    },
+    {
+      "topic_id": null,
+      "slug": "aissee-2027-182-lakh-registered-unpaid-gap-last-24-hours",
+      "title": "AISSEE 2027: 1.82 Lakh Registered, Only 1.19 Lakh Paid — Are You in the Unpaid 63,000?",
+      "date": "2026-12-01",
+      "slot": "latenoon",
+      "note": "timely slot — topic bank exhausted (90/90 used); cursor stays 90; NTA 30 Nov update (JagranJosh, opened): 1,81,975 registrations, 1,18,679 paid, ~63,296 unpaid gap; deadline tomorrow 2 Dec 11:50 PM CONFIRMED (Edex Live); angle is the unpaid-gap + payment-failure fixes + last-24-hours plan; distinct from JGPS 30 Nov evening 48-hour checklist (checklist format) and from Sainik-site coverage; draft topics 91-120 still unapproved, not used"
     }
   ]
 }
