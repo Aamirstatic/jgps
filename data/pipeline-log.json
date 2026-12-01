@@ -1269,6 +1269,14 @@
       "date": "2026-11-30",
       "slot": "evening",
       "note": "timely slot — topic bank exhausted (90/90 used); cursor stays 90; AISSEE 2027 final-48-hours checklist: form closes Wed 2 Dec 11:50 PM CONFIRMED (NTA notice 3 Nov via Hindu/TOI/Telegraph/News18), fee Rs.850/700, late window 3–6 Dec +Rs.500, correction 7–9 Dec, city slip 11 Jan 2027, admit card 25 Jan 2027, exam Sun 31 Jan 2027; registrations 1,25,332 / 73,669 paid as of 25 Nov (NTA, via 27 Nov piece); RIMCEE admit card still not out (JagranJosh 'shortly', Sainik site 29 Nov check) — not repeated as a third same-day article; distinct from JGPS documents checklist (14 Nov), late-fee guide (16 Nov), 4-day sprint (22 Nov) and evening form plan (24 Nov); draft topics 91-120 still unapproved, not used"
+    },
+    {
+      "topic_id": null,
+      "slug": "rimcee-2026-admit-card-out-download-checks-5-days-to-exam",
+      "title": "RIMCEE 2026 Admit Card Is Out: Download It Today, Run the 7 Checks, and Use the 5 Days to 6 December",
+      "date": "2026-12-01",
+      "slot": "morning",
+      "note": "timely slot — topic bank exhausted (90/90 used); cursor stays 90; RIMCEE 2026 admit card CONFIRMED out 30 Nov 2026 (live portal check 1 Dec ~7:16 AM IST; notice PDF timestamp 15:46, after the 30 Nov 2:17 PM 'still not out' check) — first dedicated admit-card-out guide on either site; also fixes a pre-existing ',,' hole in articles.ts (index 228, from the 30 Nov evening run) that broke node validation"
     }
   ]
 }
