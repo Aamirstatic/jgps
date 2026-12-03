@@ -1357,6 +1357,14 @@
       "date": "2026-12-03",
       "slot": "afternoon",
       "note": "timely slot — topic bank exhausted (90/90 used); cursor stays 90; RMS CET 2026 Class 6 final-10-days plan (exam Sun 13 Dec, single 200-mark paper, English 35% qualifying-only trap, interview 20 marks; city slip CONFIRMED out 26 Nov, admit card 6–8 Dec EXPECTED from bulletin 5–7-day window); complements today's latenoon Class 9 final-10-days plan (different paper: one paper vs two papers, different qualifying rules); distinct from JGPS 23-day calendar, 28-day pattern guide and 18-day mock cycle; draft topics 91-120 still unapproved, not used"
+    },
+    {
+      "topic_id": null,
+      "slug": "mental-maths-tables-squares-cubes-entrance-exams-toolkit",
+      "title": "Tables, Squares and Cubes: The Mental Maths Toolkit for Entrance Exams",
+      "date": "2026-12-03",
+      "slot": "evening",
+      "note": "Improvised slot from unapproved draft topics 91-120 (topic 103). No hot 48h development uncovered; cursor stays 90, bank NOT appended — Aamir's add-vs-pause decision still open."
     }
   ]
 }
