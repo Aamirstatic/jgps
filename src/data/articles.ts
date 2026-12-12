@@ -11947,6 +11947,74 @@ export const articles: Article[] = [  {
 <h2 class="text-2xl font-bold text-gray-900 mt-10 mb-4">The bottom line for today</h2>
 <p>By tonight, four things should be settled: two printed admit cards checked line by line, a centre and route you could describe without your phone, a packed bag and a written departure time, and — for AISSEE families — a correction submitted well before 11:50 PM. Everything else about tomorrow is already prepared by months of work. Saturday's job is simply to protect it.</p>`,
     faqs: [{question: `When is the RMS CET 2026 exam?`, answer: `Sunday, 13 December 2026, from 2:00 PM to 4:30 PM, in pen-and-paper mode for Class 6 and Class 9 — CONFIRMED by NTA's public notice of 8 December 2026.`}, {question: `Where do I download the RMS CET 2026 admit card?`, answer: `From exams.nta.nic.in/rmscet, using the application number and password. Admit cards were released on 8 December 2026 and are not sent by post. Print two copies and check the centre address carefully.`}, {question: `What if a detail on the admit card is wrong?`, answer: `Do not correct it by hand — NTA instructs candidates not to change any entry on the card. Contact the NTA helpdesk on 011-40759000 or 011-69227700, or email rmscet@nta.gov.in, today itself.`}, {question: `Should my child take a full mock test on Saturday?`, answer: `No. Keep Saturday to the error notebook, formula sheets and at most one short timed set in the morning. A full mock the day before mainly measures tiredness and can dent confidence before the 2:00 PM paper.`}, {question: `What else closes on Saturday 12 December 2026?`, answer: `The AISSEE 2027 correction window closes at 11:50 PM on Saturday 12 December 2026 — CONFIRMED by NTA's 10 December notice. Finish any correction by early evening so it does not disturb sleep before RMS CET.`}, {question: `How early should we reach the RMS CET centre?`, answer: `Plan backwards from the reporting time printed on the admit card and add a generous buffer for December fog, traffic and finding the right gate. Confirm the route and departure time on Saturday, not Sunday.`}],
+  },
+  {
+    slug: 'aissee-2027-correction-last-day-today-12-december-submit-before-evening',
+    title: 'AISSEE 2027 Correction Last Day Today (12 December): Submit Before Evening, Not at 11:50 PM',
+    description: 'AISSEE 2027 correction window closes tonight, 12 December at 11:50 PM. What can still be fixed, the Saturday order of work, and the 50-day plan to 31 January.',
+    keywords: 'AISSEE 2027 correction last day, AISSEE correction window closes 12 December, Sainik School entrance correction, AISSEE 2027 exam 31 January',
+    date: '12 December 2026, 11:15 AM',
+    modifiedDate: 'December 12, 2026',
+    author: 'Neha Singh',
+    authorName: 'Neha Singh',
+    authorSlug: 'neha-singh',
+    authorRole: 'Study Habits Expert',
+    authorBio: 'Neha develops effective study schedules, pomodoro techniques, and active recall methods to help students retain information efficiently without burnout.',
+    readTime: '7 mins',
+    category: 'Sainik School',
+    image: '/images/blog/aissee-2027-correction-last-day-today-12-december-submit-before-evening.webp',
+    imageAlt: 'Parent and student checking an AISSEE 2027 application form and study planner before the correction deadline',
+    content: `
+<h1>AISSEE 2027 Correction Last Day Today (12 December): Submit Before Evening, Not at 11:50 PM</h1>
+<p><em>Last verified: 12 December 2026 | Reading Time: 7 min | Author: Neha Singh</em></p>
+<p>Today, Saturday 12 December 2026, is the last day of the AISSEE 2027 application correction window. It closes at <strong>11:50 PM tonight</strong> — CONFIRMED by the National Testing Agency (NTA) correction notice, as reported independently by The Times of India Education Times and Jagran Josh. The window opened on 10 December for candidates who had already submitted their forms for Class 6 and Class 9 admission to Sainik Schools and New Sainik Schools for 2027-28. The examination itself is on <strong>Sunday, 31 January 2027</strong> — CONFIRMED.</p>
+<p>Our advice at JGPS is simple: do not treat 11:50 PM as your deadline. Treat this afternoon as your deadline. A correction submitted calmly at 3 PM, with the confirmation page saved and checked, is worth far more than a correction attempted at 11:40 PM on a slow connection with a payment page that will not load. This guide gives you the exact order to work in today, what can still be changed, what cannot, and how to turn tomorrow into Day 1 of the final 50-day preparation stretch.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-4">What can still be changed today — and what is locked</h2>
+<p>Only permitted particulars can be corrected, and this is a one-time facility — CONFIRMED. Once you submit, the form is frozen, so the checking must happen before you press submit, not after.</p>
+<table>
+<tr><th>Can be changed today</th><th>Only ONE of these three</th><th>Cannot be changed</th></tr>
+<tr><td>Date of birth, gender, category and sub-category, class applied for, medium of examination</td><td>Candidate name, father's name, or mother's name</td><td>Registered mobile number</td></tr>
+<tr><td>Photograph, signature and thumb impression</td><td>Choose the single most important name correction</td><td>Registered email address</td></tr>
+<tr><td>Category, date-of-birth, domicile and studentship certificates</td><td>—</td><td>Permanent and present addresses</td></tr>
+<tr><td>All four examination city preferences</td><td>—</td><td>—</td></tr>
+</table>
+<p>Two points deserve a second look. First, all four city preferences can be revised — CONFIRMED. Choose cities your family can genuinely reach on a January morning, in an order you would accept, not cities chosen in a hurry when the form was first filled. Second, if a change creates a fee difference, the additional amount must be paid online by card, net banking or UPI for the correction to take effect, and no refund is given if the revised fee is lower — CONFIRMED. Keep a working payment method beside you before you log in, not after.</p>
+<p>One special case also closes tonight: eligible Hatti-community candidates from the Trans-Giri region of Sirmaur district, Himachal Pradesh, may update their category in this window following the Himachal Pradesh High Court judgment of 28 November 2026, subject to eligibility and valid supporting documents — CONFIRMED. If that applies to your family, the supporting certificate must be ready before you start.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-4">The Saturday order of work: finish before evening</h2>
+<p>Work in this order and the job takes under an hour. The sequence matters because the one-time submission cannot be undone.</p>
+<table>
+<tr><th>Step</th><th>What to do</th><th>Why it comes here</th></tr>
+<tr><td>1. Paper check first</td><td>Compare the submitted form against the child's school records and certificates, line by line, away from the portal</td><td>You decide every change before the clock and the login screen pressure you</td></tr>
+<tr><td>2. Decide the one name</td><td>If more than one name looks wrong, pick the single correction that matters most for matching school records</td><td>Only one of the three names can be changed</td></tr>
+<tr><td>3. Ready the files</td><td>Keep any replacement photo, signature, thumb impression or certificate ready to upload</td><td>Searching for files mid-session is how sessions time out</td></tr>
+<tr><td>4. Log in on the official portal</td><td>Use exams.nta.nic.in/sainik-school-society only, with the application number and password</td><td>Forwarded links are not the official route</td></tr>
+<tr><td>5. Edit, then re-read everything</td><td>Make the changes, then read the full preview slowly, including fields you did not touch</td><td>One submission only; the form freezes after it</td></tr>
+<tr><td>6. Pay any fee difference</td><td>Complete online payment if the portal asks for an additional amount</td><td>An unpaid difference can stop the correction taking effect</td></tr>
+<tr><td>7. Save the confirmation</td><td>Download and print the confirmation page; keep a photo of it on a parent's phone too</td><td>This is your proof of the final, frozen form</td></tr>
+</table>
+<p>If nothing in the form is wrong, you do not need to submit a correction at all. Open the form, verify it against your documents, and leave it untouched. A needless edit on the last day creates risk where none existed. For the field-by-field background, see our earlier guide, <a href="/blog/aissee-2027-correction-closes-12-december-fix-fields-51-day-plan/">the fields you can still fix and the plan after the window</a>, and if your family also has the RMS CET examination tomorrow, read <a href="/blog/saturday-12-december-two-deadlines-rms-cet-aissee-correction/">our Saturday double-deadline timetable</a> so the two jobs do not collide this evening.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-4">After you submit: the form is done, the 50 days begin</h2>
+<p>From tomorrow, Sunday 13 December, there are 50 days to the 31 January examination. That is long enough to change a result and short enough that drifting for a week is visible in the score. In our <a href="/coaching/sainik-school/">Sainik School coaching</a> batches at Joya, we split a stretch like this into three blocks, and parents at home can copy the same rhythm.</p>
+<p><strong>Days 1–20 (13 December – 1 January): repair the weak chapters.</strong> One timed section a day, marked the same evening, with every error written into a notebook in the child's own words. Speed work comes second; accuracy first.</p>
+<p><strong>Days 21–40 (2 – 21 January): full-paper rhythm.</strong> Two complete mock papers a week under examination timing, on the same days each week, with the error notebook reviewed before the next paper. Our free <a href="/mock-test/">online mock test</a> is a low-pressure way to practise sitting, timing and reviewing if your child is new to timed papers.</p>
+<p><strong>Days 41–50 (22 – 31 January): taper.</strong> Shorter revision sets, formula and vocabulary review, early nights. No new book, no new method in the final week. The admit card and exam-city details will come through the official portal in due course — EXPECTED to follow NTA's usual sequence after the correction window; watch the portal and the registered email and mobile, which is exactly why those locked contact details matter.</p>
+<p>Families also preparing for the UP Sainik School examination on 20 December should sequence, not stack, the two plans — our <a href="/blog/up-sainik-school-final-10-days-plan-10-19-december/">final-10-days UP Sainik plan</a> shows how the coming week divides. One paper at a time, one deadline at a time: correction today, the next examination next, AISSEE on 31 January.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-4">Three mistakes we see every correction window</h2>
+<p><strong>Waiting for the last hour.</strong> Portals slow down when thousands of families log in together, and a payment failure at 11:45 PM leaves no recovery time. Submitting this afternoon removes the crowd from your evening.</p>
+<p><strong>Correcting from memory.</strong> Names and dates must match documents, not family habit. Keep the school record or certificate open beside the keyboard and copy spellings exactly.</p>
+<p><strong>Submitting, then checking.</strong> The facility is one-time. The preview screen is your last chance to catch a wrong city order or a swapped digit in the date of birth. Read it aloud if that helps; parents catch errors by ear that eyes skip.</p>
+<div class="bg-[#035c00]/5 border border-[#035c00]/20 rounded-lg p-5 my-8">
+<p><strong>Need help planning the final 50 days?</strong> JGPS, Joya (Amroha) runs entrance coaching for Sainik School, AMU, JMI and Navodaya aspirants. Call or WhatsApp <a href="tel:+919997161490">+91 9997161490</a> to ask about batches and a study plan for your child.</p>
+</div>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-4">Frequently asked questions</h2>
+<p><strong>When exactly does the AISSEE 2027 correction window close?</strong><br>At 11:50 PM tonight, Saturday 12 December 2026 — CONFIRMED. We recommend submitting this afternoon rather than in the final hour.</p>
+<p><strong>Where do I make the correction?</strong><br>Only on the official portal, exams.nta.nic.in/sainik-school-society, logging in with the application number and password.</p>
+<p><strong>Can I change the registered mobile number or email?</strong><br>No. The registered mobile number, email address and both addresses cannot be changed in this window — CONFIRMED. Watch those contact details for later NTA communication.</p>
+<p><strong>How many names can I correct?</strong><br>Only one of the three: the candidate's name, the father's name or the mother's name. Choose the correction that matters most for matching school records.</p>
+<p><strong>What if my correction changes the fee?</strong><br>Any additional amount must be paid online by card, net banking or UPI for the correction to take effect; no refund is given if the revised fee is lower — CONFIRMED.</p>
+<p><strong>When is the AISSEE 2027 examination?</strong><br>Sunday, 31 January 2027 — CONFIRMED, for Class 6 and Class 9 admission to Sainik Schools and New Sainik Schools for 2027-28.</p>
+`,
+    faqs: [{question: `When exactly does the AISSEE 2027 correction window close?`, answer: `At 11:50 PM tonight, Saturday 12 December 2026 — CONFIRMED. We recommend submitting this afternoon rather than in the final hour.`}, {question: `Where do I make the correction?`, answer: `Only on the official portal, exams.nta.nic.in/sainik-school-society, logging in with the application number and password.`}, {question: `Can I change the registered mobile number or email?`, answer: `No. The registered mobile number, email address and both addresses cannot be changed in this window — CONFIRMED.`}, {question: `How many names can I correct?`, answer: `Only one of the three: the candidate's name, the father's name or the mother's name.`}, {question: `What if my correction changes the fee?`, answer: `Any additional amount must be paid online by card, net banking or UPI for the correction to take effect; no refund is given if the revised fee is lower — CONFIRMED.`}, {question: `When is the AISSEE 2027 examination?`, answer: `Sunday, 31 January 2027 — CONFIRMED, for Class 6 and Class 9 admission to Sainik Schools and New Sainik Schools for 2027-28.`}],
   }
 ];
 export function getArticlesByAuthor(authorName: string): Article[] {

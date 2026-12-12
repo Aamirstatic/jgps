@@ -1628,6 +1628,14 @@
       "date": "2026-12-12",
       "slot": "morning",
       "note": "timely slot — topic bank exhausted (90/90 used); cursor stays 90; RMS CET Sun 13 Dec 2:00-4:30 PM (CONFIRMED NTA 8 Dec notice, admit card out 8 Dec) Saturday daytime checklist: admit-card line check, centre/travel rehearsal, light revision only, afternoon-paper food/sleep; AISSEE correction closes 11:50 PM tonight cross-referenced; distinct from night-before evening plan (10 Dec) and double-duty timetable (11 Dec evening); draft topics 91-120 still unapproved, not used"
+    },
+    {
+      "topic_id": null,
+      "slug": "aissee-2027-correction-last-day-today-12-december-submit-before-evening",
+      "title": "AISSEE 2027 Correction Last Day Today (12 December): Submit Before Evening, Not at 11:50 PM",
+      "date": "2026-12-12",
+      "slot": "latenoon",
+      "note": "timely slot — topic bank exhausted (90/90 used); cursor stays 90; AISSEE correction closes TONIGHT 12 Dec 11:50 PM (NTA notice via TOI Education Times + Jagran Josh, opened); submit-before-evening order of work + locked fields + fee-difference rule + Hatti case + 50-day plan from 13 Dec to 31 Jan exam; distinct coaching angle from Sainik-site correction pieces and JGPS 11 Dec closes-tomorrow guide; ~1,413 words incl tables/FAQs, 6 FAQs, Neha Singh; draft topics 91-120 still unapproved, not used"
     }
   ]
 }
