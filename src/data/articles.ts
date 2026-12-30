@@ -15226,6 +15226,84 @@ export const articles: Article[] = [  {
 </div>
 <p><em>Sources checked 29 December 2026: two independent guides to the AMU Guide to Admissions (Schools) 2027-28 (StudyBuddyEdu, updated 29 December 2026; Vishvo, updated 29 December 2026), which agree on the 28 January and 4 February last dates, Rs 800 / Rs 1,100 fee, 6-10 February correction window and the 28 March 2027 test. The reported 28 December opening day is single-source and labelled EXPECTED above. Always confirm on amucontrollerexams.com before paying.</em></p>`,
     faqs: [{question: `What is the last date for AMU school admission 2027-28?`, answer: `Thursday, 28 January 2027 without late fee, and Thursday, 4 February 2027 with late fee, for Class 1, Class 6 and Class 9. A correction window runs from 6 to 10 February 2027.`}, {question: `When is the AMU Class 6 and Class 9 entrance test?`, answer: `Both tests are on Sunday, 28 March 2027. Class 9 is at 10:00 AM and Class 6 at 4:00 PM. Each paper is two hours, 85 objective questions, no negative marking, followed by a 15-mark interview for those who qualify.`}, {question: `Is there an entrance test for AMU Class 1?`, answer: `No. Class 1 selection is through a draw of lots. AMU will notify the date and procedure separately, so be careful of anyone selling a Class 1 test syllabus for this session.`}, {question: `What is the AMU school admission form fee?`, answer: `Rs 800 up to 28 January 2027 and Rs 1,100 in all with the late fee up to 4 February. Children with benchmark disabilities pay Rs 100. The fee is paid online, and the payment must show on your application dashboard for the form to count as submitted.`}, {question: `What is the age limit for AMU Class 6 admission 2027-28?`, answer: `The child must be 10 to 12 years old on 31 March 2027, which means born between 1 April 2015 and 31 March 2017, both days included. The rule is strict, so check the birth certificate before paying.`}, {question: `Does this form cover AMU Class 11 admission?`, answer: `No. This guide and form cover Class 1, Class 6 and Class 9 only. AMU has not given Class 11 details for 2027-28 in it, so Class 10 families should wait for the separate senior secondary notice.`}],
+  },
+  {
+    slug: 'up-school-holiday-calendar-2027-26-holidays-amroha-parents',
+    title: 'UP School Holiday Calendar 2027 Is Out: 26 Holidays and a 27-Day Summer Break - Amroha Parents\' Planning Guide',
+    description: 'UP 2027 school calendar: 26 holidays, summer break 20 May to 15 June, winter break 31 December to 14 January. Full list for Amroha parents.',
+    keywords: 'UP school holiday list 2027, UP Basic Shiksha Parishad holidays 2027, UP school summer vacation 2027, school holidays Uttar Pradesh 2027',
+    date: '30 December 2026, 7:15 AM',
+    modifiedDate: 'December 30, 2026',
+    author: 'Ravi Prakash',
+    authorName: 'Ravi Prakash',
+    authorSlug: 'ravi-prakash',
+    authorRole: 'Current Affairs & GK Faculty',
+    authorBio: 'Ravi is an expert in keeping young minds updated with global events and static GK. His materials are highly effective for the AISSEE General Knowledge section.',
+    readTime: '6 mins',
+    category: 'Local Guide',
+    image: '/images/blog/up-school-holiday-calendar-2027-26-holidays-amroha-parents.webp',
+    imageAlt: 'A study planner and calendar on a desk, representing planning around the UP school holiday calendar 2027',
+    content: `<h1>UP School Holiday Calendar 2027 Is Out: 26 Holidays and a 27-Day Summer Break - Amroha Parents' Planning Guide</h1>
+<p><em>Last verified: 30 December 2026 | Reading Time: 6 min | Author: Ravi Prakash</em></p>
+<p><strong>CONFIRMED:</strong> the Uttar Pradesh Basic Education Board (Basic Shiksha Parishad) has released its annual holiday calendar for 2027 for government council-run and recognised basic schools across the state. The Times of India (29 December, 4:21 PM), Careers360 (29 December, 2:51 PM) and Telegraph India (updated 29 December, 4:03 PM) - all opened this morning - agree on the headline numbers: <strong>26 festival and occasion holidays</strong> in 2027, a <strong>27-day summer vacation from 20 May to 15 June 2027</strong>, and a <strong>15-day winter break from 31 December 2027 to 14 January 2028</strong>. The calendar was issued through a circular by the Board Secretary at Prayagraj.</p>
+<p>For Amroha families, the timing matters. Tomorrow, Thursday 31 December 2026, the current winter vacation begins for council schools, running to Thursday 14 January 2027. This new calendar tells you what the rest of 2027 looks like after that - and, just as usefully, which of the 26 listed holidays will not actually give your child an extra day off. Read it with a pen, not just as a forwarded list.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-4">The full list of 26 holidays in 2027</h2>
+<p><strong>CONFIRMED:</strong> all three reports carry the same 26 dates. They cover national occasions, religious festivals and birth anniversaries of prominent personalities. Here is the complete list, with the day of the week so you can see at a glance which ones land on a weekend.</p>
+<table><thead><tr><th>Holiday</th><th>Date in 2027</th><th>Day</th></tr></thead><tbody>
+<tr><td>Makar Sankranti</td><td>14 January</td><td>Thursday</td></tr>
+<tr><td>Republic Day / Basant Panchami</td><td>26 January</td><td>Tuesday</td></tr>
+<tr><td>Sant Ravidas Jayanti</td><td>20 February</td><td>Saturday</td></tr>
+<tr><td>Maha Shivaratri</td><td>6 March</td><td>Saturday</td></tr>
+<tr><td>Eid-ul-Fitr</td><td>10 March</td><td>Wednesday</td></tr>
+<tr><td>Holika Dahan</td><td>22 March</td><td>Monday</td></tr>
+<tr><td>Holi</td><td>23 March</td><td>Tuesday</td></tr>
+<tr><td>Good Friday</td><td>26 March</td><td>Friday</td></tr>
+<tr><td>Dr BR Ambedkar Jayanti</td><td>14 April</td><td>Wednesday</td></tr>
+<tr><td>Ram Navami</td><td>15 April</td><td>Thursday</td></tr>
+<tr><td>Mahavir Jayanti</td><td>19 April</td><td>Monday</td></tr>
+<tr><td>Eid-ul-Adha (Bakrid)</td><td>17 May</td><td>Monday</td></tr>
+<tr><td>Buddha Purnima</td><td>20 May</td><td>Thursday</td></tr>
+<tr><td>Muharram</td><td>16 June</td><td>Wednesday</td></tr>
+<tr><td>Independence Day / Eid-e-Milad</td><td>15 August</td><td>Sunday</td></tr>
+<tr><td>Raksha Bandhan</td><td>17 August</td><td>Tuesday</td></tr>
+<tr><td>Janmashtami</td><td>24 August</td><td>Tuesday</td></tr>
+<tr><td>Gandhi Jayanti</td><td>2 October</td><td>Saturday</td></tr>
+<tr><td>Dussehra (Mahanavami)</td><td>8 October</td><td>Friday</td></tr>
+<tr><td>Dussehra (Vijayadashami)</td><td>9 October</td><td>Saturday</td></tr>
+<tr><td>Diwali</td><td>29 October</td><td>Friday</td></tr>
+<tr><td>Govardhan Puja</td><td>30 October</td><td>Saturday</td></tr>
+<tr><td>Bhai Dooj</td><td>31 October</td><td>Sunday</td></tr>
+<tr><td>Guru Nanak Jayanti</td><td>14 November</td><td>Sunday</td></tr>
+<tr><td>Hazrat Ali's Birthday</td><td>12 December</td><td>Sunday</td></tr>
+<tr><td>Christmas</td><td>25 December</td><td>Saturday</td></tr>
+</tbody></table>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-4">Four overlaps parents should notice before planning travel</h2>
+<p>The number 26 sounds generous until you check the calendar against itself. First, Makar Sankranti on Thursday 14 January 2027 is the last day of the winter vacation that starts tomorrow, so it adds no separate day - it is already inside the break. Our guide to <a href="/blog/up-winter-vacation-15-days-31-december-entrance-prep-plan-amroha/">using the 15-day winter vacation well</a> covers that stretch.</p>
+<p>Second, Buddha Purnima on Thursday 20 May 2027 is also the first day of the summer vacation. Third, two holidays share single dates: Republic Day and Basant Panchami both fall on Tuesday 26 January, and Independence Day and Eid-e-Milad both fall on Sunday 15 August. <strong>CONFIRMED:</strong> the Board's instructions say no additional holiday will be granted if two or more festivals fall on the same date, so do not expect a compensatory day for either pair.</p>
+<p>Fourth, by our count of the published list, 10 of the 26 holidays fall on a Saturday or a Sunday. Whether a Saturday holiday helps your family depends on your school's own weekly pattern, so check that before booking anything around, for example, Gandhi Jayanti on Saturday 2 October or Christmas on Saturday 25 December. The genuinely useful midweek breaks for family planning are the Holi pair on 22 and 23 March, Ambedkar Jayanti and Ram Navami back to back on 14 and 15 April, and the Diwali stretch from Friday 29 October to Sunday 31 October.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-4">Vacations and school timings for 2027</h2>
+<p><strong>CONFIRMED:</strong> summer vacation runs from 20 May to 15 June 2027, which the reports count as 27 days, and the next winter break runs from 31 December 2027 to 14 January 2028, counted as 15 days. Note what that means for the summer: children return in mid-June, and Muharram on Wednesday 16 June falls immediately after the break ends. Families planning a long trip home should work backwards from 15 June, not from the end of June.</p>
+<p>The circular also fixes seasonal timings. <strong>CONFIRMED:</strong> from 1 April to 30 September, schools run from 8 AM to 2 PM, with prayer and yoga from 8:00 to 8:15 AM and recess from 10:30 to 11:00 AM. From 1 October to 31 March, schools run from 9 AM to 3 PM, with prayer and yoga from 9:00 to 9:15 AM and recess from 12 noon to 12:30 PM. The Board adds that timings may be adjusted in extreme summer or winter weather, which is exactly the district-order pattern Amroha parents have seen in past cold waves.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-4">What this calendar does not cover</h2>
+<p>This is a basic-schools calendar. <strong>EXPECTED:</strong> it does not by itself set holidays for secondary classes or for private schools following their own calendars, so a Class 9 or Class 11 student in the same house may be on a completely different schedule - as our earlier report on <a href="/blog/up-secondary-classes-no-winter-vacation-class-9-11-exams-january-amroha/">secondary classes getting no winter vacation</a> explained. If your child studies in a private school in Joya, Amroha or Gajraula, treat this list as a reference and confirm the school's own calendar from its office or diary.</p>
+<p>Three more rules from the circular are worth knowing. <strong>CONFIRMED:</strong> dates of Muslim festivals may change depending on moon sighting, so Eid-ul-Fitr on 10 March, Eid-ul-Adha on 17 May, Muharram on 16 June and Eid-e-Milad on 15 August should all be treated as provisional until the moon is sighted. <strong>CONFIRMED:</strong> any special holiday outside this calendar requires a written order from the District Magistrate - a forwarded message is not an order. And <strong>CONFIRMED:</strong> schools must organise programmes on national festivals and teach students about freedom-movement revolutionaries, social reformers and other prominent personalities, so Republic Day and Independence Day are working, ceremonial days for many children rather than simple days off.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-4">How Amroha parents should use this calendar</h2>
+<ul>
+<li><strong>Mark the two vacations first:</strong> 20 May to 15 June 2027 and 31 December 2027 to 14 January 2028. Everything else is a single day.</li>
+<li><strong>Circle the real midweek breaks:</strong> 10 March, 22-23 March, 14-15 April, 17 August, 24 August and 29 October are the dates that can anchor a family visit.</li>
+<li><strong>Do not double-count overlaps:</strong> 14 January and 20 May sit inside vacations; 26 January and 15 August each carry two occasions but one holiday.</li>
+<li><strong>Keep entrance preparation on its own track:</strong> a holiday list is not a study plan. Families targeting Navodaya or AMU should map revision around these dates using our <a href="/coaching/navodaya-vidyalaya/">Navodaya coaching</a> and <a href="/coaching/amu-entrance/">AMU entrance coaching</a> pages, and test readiness with the free <a href="/mock-test/">JGPS mock test</a>.</li>
+<li><strong>Confirm before you travel:</strong> moon-sighting shifts and District Magistrate orders can move individual days, so recheck with your school in the week before any trip.</li>
+</ul>
+<p>One honest caution to end with: a state calendar is a planning tool, not a promise for every school gate in Amroha district. District orders, weather and your own school's decisions can still change individual days. What this calendar does give you, a full year ahead, is the framework - and families who plan around the framework early are the ones who are not surprised in March, May or October.</p>
+<div class="bg-[#035c00]/5 border border-[#035c00]/20 rounded-lg p-5 my-8"><p><strong>Planning admissions or entrance coaching for 2027?</strong> Talk to Jai Govind Public School, Joya, about admissions and coaching batches. Call or WhatsApp <a href="tel:+919997161490">+91 9997161490</a>, or see the <a href="/admission/">admissions page</a>.</p></div>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-4">Sources checked on 30 December 2026</h2>
+<ul>
+<li>Times of India, 29 December 2026, 4:21 PM: 26 holidays, full month-wise list, summer 20 May to 15 June, winter 31 December 2027 to 14 January 2028, seasonal timings and circular instructions.</li>
+<li>Careers360, 29 December 2026, 2:51 PM: same 26-holiday list, vacations, timings and instructions, issued by the Board Secretary, Prayagraj.</li>
+<li>Telegraph India, updated 29 December 2026, 4:03 PM: same 26 holidays and both vacation periods.</li>
+</ul>`,
+    faqs: [{question: `How many school holidays has UP announced for 2027?`, answer: `CONFIRMED: 26 festival and occasion holidays for government council-run and recognised basic schools, plus a 27-day summer vacation and a 15-day winter break, as reported by the Times of India, Careers360 and Telegraph India on 29 December 2026.`}, {question: `When is the UP school summer vacation in 2027?`, answer: `CONFIRMED: from 20 May to 15 June 2027, counted as 27 days in the reports. Buddha Purnima on 20 May falls on the first day of the break, and Muharram on 16 June falls just after it ends.`}, {question: `When is the next winter vacation after the current one?`, answer: `CONFIRMED: from 31 December 2027 to 14 January 2028, counted as 15 days. The current winter vacation for council schools starts tomorrow, Thursday 31 December 2026, and runs to Thursday 14 January 2027.`}, {question: `Does this holiday calendar apply to private schools and Classes 9 to 12?`, answer: `EXPECTED: no, not by itself. This is the Basic Education Board calendar for council-run and recognised basic schools. Private schools and secondary classes may follow different schedules, so confirm your own school's calendar.`}, {question: `Can the Eid and Muharram dates in the list change?`, answer: `CONFIRMED: yes. The Board's instructions say dates of Muslim festivals may change depending on moon sighting, so treat Eid-ul-Fitr (10 March), Eid-ul-Adha (17 May), Muharram (16 June) and Eid-e-Milad (15 August) as provisional.`}, {question: `What are the school timings under the 2027 calendar?`, answer: `CONFIRMED: 8 AM to 2 PM from 1 April to 30 September, and 9 AM to 3 PM from 1 October to 31 March, with prayer and yoga in the first 15 minutes. Timings may be adjusted in extreme weather, and any special holiday needs a written District Magistrate order.`}],
   }
 ];
 export function getArticlesByAuthor(authorName: string): Article[] {
