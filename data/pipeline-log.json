@@ -2300,6 +2300,14 @@
       "date": "2027-01-02",
       "slot": "morning",
       "note": "timely/hot slot - topic bank exhausted (90/90), cursor stays 90; NTA public notice 31 Dec detailed schedule: Paper 1 20-24 Jan two shifts 9-12/3-6, 28 Jan morning only, Paper 2A/2B 28 Jan afternoon, combined to 6:30 PM, admit card 13 Jan, city slip 30 Dec not admit card CONFIRMED (Business Today 1 Jan + Careers360 1 Jan, both opened 2 Jan, agree); individual date/shift EXPECTED until admit card; paper-wise timetable angle distinct from JGPS city-slip pieces and Sainik site (only JEE withdrawal slug); 1212 words incl table/sources, 6 FAQs, Neha Singh; untracked public/docs PDFs + docs-manifest left untouched"
+    },
+    {
+      "topic_id": null,
+      "slug": "rms-cet-2026-official-answer-key-out-challenge-closes-today-2-january-amroha",
+      "title": "RMS CET 2026 Official Answer Key Is Out — Challenges Close Today, 2 January: The Amroha Parent's Score-Check Guide",
+      "date": "2027-01-02",
+      "slot": "latenoon",
+      "note": "timely/hot slot - topic bank exhausted (90/90), cursor stays 90; RMS CET provisional key + scanned OMR + recorded responses released 31 Dec 2026, viewing/challenges close today 2 Jan 2027, Rs200 per question/response non-refundable (Jagran Josh + SarkariResults reporting NTA notice 31 Dec, both opened 2 Jan); section floors Class 6 English 35% qualifying-only, Intelligence/Maths/GK 40%, Class 9 50% per paper from bulletin via earlier JGPS guides; Stage-I result Jan 2027 exact day unannounced, no cutoff published; score-check order + 3-test challenge standard + AISSEE 31 Jan fork; ALSO fixed pre-existing syntax error in 2 Jan morning JEE article description line that broke articles.ts import (site build blocker); 6 FAQs, Amit Kumar; untracked public/docs PDFs + docs-manifest left untouched"
     }
   ]
 }
